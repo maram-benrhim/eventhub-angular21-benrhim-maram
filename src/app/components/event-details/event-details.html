@@ -1,0 +1,31 @@
+@if (event(); as e) {
+  <article>
+    <img [src]="e.imageUrl" alt="" />
+    <div class="body">
+      <p class="category">{{ e.category | uppercase }}</p>
+      <h1>{{ e.title }}</h1>
+      <dl>
+        <dt>Date</dt>
+        <dd>{{ e.date | date: 'EEEE d MMMM y' }}</dd>
+        <dt>Lieu</dt>
+        <dd>{{ e.place }}</dd>
+        <dt>Prix</dt>
+        <dd>
+          @if (e.price === 0) {
+            Gratuit
+          } @else {
+            {{ e.price | currency: 'TND' : 'code' : '1.0-0' }}
+          }
+        </dd>
+      </dl>
+      <p>{{ e.description }}</p>
+      <a routerLink="/events">Retour aux événements</a>
+    </div>
+  </article>
+} @else {
+  <section class="missing">
+    <h1>Événement introuvable</h1>
+    <p>Aucun événement ne correspond à l'identifiant « {{ id() }} ».</p>
+    <a routerLink="/events">Retour aux événements</a>
+  </section>
+}
