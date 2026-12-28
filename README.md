@@ -1,6 +1,6 @@
 # EventHub
 
-Mini-projet Angular 21 réalisé par **Prénom Nom** (classe : ...).
+Mini-projet Angular 21 réalisé par **Maram Benrhim**.
 
 ## Description
 
@@ -18,8 +18,8 @@ EventHub présente les activités d'une association étudiante : ateliers, conf�
 ## Installation et lancement
 
 ```bash
-git clone URL_DU_DEPOT
-cd NOM_DU_DOSSIER
+git clone https://github.com/maram-benrhim/eventhub-angular21-benrhim-maram.git
+cd eventhub-angular21-benrhim-maram
 npm install
 npm start
 ```
